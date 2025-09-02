@@ -1,0 +1,81 @@
+/* Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d1117; /* dark theme */
+  padding: 12px 24px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-left a {
+  color: #f0f6fc;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-left a:hover {
+  color: #58a6ff;
+}
+
+.nav-right {
+  position: relative;
+}
+
+.profile-btn {
+  background: none;
+  border: none;
+  color: #f0f6fc;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.profile-menu {
+  position: absolute;
+  right: 0;
+  margin-top: 8px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  min-width: 150px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+  display: none;
+  flex-direction: column;
+}
+
+.profile-menu.active {
+  display: flex;
+}
+
+.profile-menu span {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #c9d1d9;
+}
+
+.profile-menu button {
+  padding: 10px 14px;
+  font-size: 14px;
+  text-align: left;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #f85149;
+  transition: background 0.2s ease;
+}
+
+.profile-menu button:hover {
+  background: #21262d;
+}
